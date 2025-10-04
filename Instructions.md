@@ -1,5 +1,3 @@
-Welcome to the Nro-Galaxy-Editor wiki!
-
 Instructions
 ========================
 **The current version doesn't require you to extract your gamestate anymore, it can now directly save and load your file** 
