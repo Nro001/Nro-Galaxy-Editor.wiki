@@ -7,6 +7,7 @@ Check the controls for the features
 **Saving and Loading**: You can now save and load your save-file without extracting `gamestate`
 * * Added a save-as function 
 * * Fixed most lag and freezing issues
+
 **Editor**
 * * Undo and Redo function
 * * Configuration for various options
@@ -14,6 +15,7 @@ Check the controls for the features
 * * Grid Mode `G`
 * * Shortcuts to search, new, save, grid mode
 * * Scalable and Minimizable editors
+
 **Star Editing**
 * * Can click at the X and Y bars to type
 * * Can now click on the individual buttons of each digit to increase or decrease them
@@ -21,10 +23,12 @@ Check the controls for the features
 * * Can modify pickable range using config panel (might overlap)
 * * Can be scaleable both name and star
 * * Toggable simplified version (Grid Mode)
+
 **Hyperlane Editing**
 * * Can now change the behaviour after pairing stars
 * * Can toggle attaching and detaching
 * * Can change color and width of the lanes appearance in the editor
+
 **Nebula Editing**
 * * Can click stars to add/remove them
 * * Can edit properties of a nebula
