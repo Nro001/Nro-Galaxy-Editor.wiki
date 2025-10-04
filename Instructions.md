@@ -20,6 +20,11 @@ Loading gamestate
 
 Saving gamestate
 ------------------------
-1. Open your `.sav` file and drag and drop the `gamestate` to a folder then drag that file to the screen or open it using the file explorer. **(You must put it to a folder, the application won't read the temp folder)**
-   
-3. Either way, the application will freeze as it tries to read the contents.
+After you've made changes to your gamestate, follow these steps
+
+* The results of the changes are located: `.../export/`
+
+1. Make a copy of the .sav file you used to extract your `gamestate` **DON'T ARCHIVE, MAKE A COPY** 
+2. Open the copied zip and **DRAG** `gamestate` to the zip so it can overwrite the contents.
+
+Bam! you're done! Congratulations, now the denizens of your galaxy are confused why their constellations have changed in just a day. Was there a large clusters of wormhole that transported everyone there? Did some shmuck invented teleportation and suddenly pressed the big red button? or is everything just a simulation? Who knows? **Maybe it has always been there. What was, will be; What will be, was.**
