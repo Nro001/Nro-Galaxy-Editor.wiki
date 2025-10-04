@@ -1,3 +1,5 @@
+NOTE
+========================
 **The current version doesn't require you to extract your gamestate anymore, it can now directly save and load your file** 
 
 However, if you want the old way or the main method is not working, follow these steps:
