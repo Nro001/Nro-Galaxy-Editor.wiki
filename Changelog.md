@@ -1,4 +1,4 @@
-**2.0: A complete remake**
+**2.0: A Complete Remake**
 ------------------------
 
 This is a complete remake from the ground-up from code to art, the previous changelogs only reflects the previous version.
@@ -34,6 +34,10 @@ Check the controls for the features
 * * Can edit properties of a nebula
 * * Toggable simplified nebula (Grid Mode)
 
+**Search**
+* * Can ping the star
+* * Can teleport to the selected star
+* * Can click the star through the search
 
 <img width="1278" alt="image" src="https://github.com/user-attachments/assets/ccebd605-a3d1-47ad-80aa-5c04ab3f457f" />
 
