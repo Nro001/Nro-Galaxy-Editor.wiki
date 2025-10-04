@@ -1,3 +1,38 @@
+**2.0: A COMPLETE REMAKE**
+------------------------
+
+This is a complete remake from the ground-up from code to art, the previous changelogs only reflects the previous version.
+Check the controls for the features
+
+**Saving and Loading**: You can now save and load your save-file without extracting `gamestate`
+* * Added a save-as function 
+* * Fixed most lag and freezing issues
+**Editor**
+* * Undo and Redo function
+* * Configuration for various options
+* * Loading/Progress bar for saving and loading
+* * Grid Mode `G`
+* * Shortcuts to search, new, save, grid mode
+* * Scalable and Minimizable editors
+**Star Editing**
+* * Can click at the X and Y bars to type
+* * Can now click on the individual buttons of each digit to increase or decrease them
+* * Can modify drag threshold using config panel
+* * Can modify pickable range using config panel (might overlap)
+* * Can be scaleable both name and star
+* * Toggable simplified version (Grid Mode)
+**Hyperlane Editing**
+* * Can now change the behaviour after pairing stars
+* * Can toggle attaching and detaching
+* * Can change color and width of the lanes appearance in the editor
+**Nebula Editing**
+* * Can click stars to add/remove them
+* * Can edit properties of a nebula
+* * Toggable simplified nebula (Grid Mode)
+
+
+<img width="1278" alt="image" src="https://github.com/user-attachments/assets/ccebd605-a3d1-47ad-80aa-5c04ab3f457f" />
+
 **1.8: Optimized and Bridge**
 ------------------------
 Notice: Not tested in-game since I've stopped playing for months, make an issue if there's another bug, the editor can read the modified save file so at the very least it should work.
