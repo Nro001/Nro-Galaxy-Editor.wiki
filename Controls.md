@@ -40,12 +40,18 @@ Star Editor
 Hyperlane Editor
 ------------------------
 `Right-Click` Click a star to another to link them, click on the star itself if you want to cancel.
+
+* You can also disable connecting or disconnecting by toggling ATTACH or DETACH
+* You can change the type of lane from normal to bridge ones 
+
 | Mode  | Description |
 | ------------- | ------------- |
 | Pair | Default mode. Click two stars to pair them |
 | Jump | Automatically selects the second star after the first pairing |
 | Center | Automatically selects the first star after the first pairing  |
 | Isolate | Click on a star to remove all its hyperlane  |
+
+
 
 Nebula Editor
 ------------------------
