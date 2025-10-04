@@ -1,4 +1,4 @@
-**2.0: A COMPLETE REMAKE**
+**2.0: A complete remake**
 ------------------------
 
 This is a complete remake from the ground-up from code to art, the previous changelogs only reflects the previous version.
