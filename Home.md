@@ -1,0 +1,2 @@
+[`Controls and Functions`](https://github.com/Nro001/Nro-Galaxy-Editor/wiki/Controls) [`gamestate-method`](https://github.com/Nro001/Nro-Galaxy-Editor/wiki/Instructions#gamestate-method)
+------------------------
